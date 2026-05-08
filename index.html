@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMZ MISHYY</title>
+
+  <style>
+
+    a { 
+        color: #f0f0f0;
+        transform: scale(1.05);
+        
+    }
+    
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('cover.jpg') no-repeat center center/cover;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Dark Overlay */
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(3px);
+    }
+
+    /* Poster Card */
+    .poster {
+      position: relative;
+      z-index: 2;
+      width: 90%;
+      max-width: 700px;
+      padding: 50px;
+      border-radius: 25px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(12px);
+      color: white;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    .poster small {
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+
+    .poster h1 {
+      font-size: 70px;
+      margin: 20px 0;
+      line-height: 1.1;
+      text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .poster p {
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .poster button {
+      padding: 14px 35px;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: black;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .poster button:hover {
+      transform: scale(1.05);
+      background: #f0f0f0;
+    }
+
+    /* Glow Effects */
+    .glow1,
+    .glow2 {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      filter: blur(100px);
+      z-index: 1;
+    }
+
+    .glow1 {
+      background: rgba(255, 0, 150, 0.3);
+      top: 50px;
+      left: 50px;
+    }
+
+    .glow2 {
+      background: rgba(0, 150, 255, 0.3);
+      bottom: 50px;
+      right: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .poster h1 {
+        font-size: 45px;
+      }
+
+      .poster p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="glow1"></div>
+  <div class="glow2"></div>
+
+  <div class="poster">
+    <small>REGISTER • PLAY • WIN</small>
+    <h1>AMZ MISHYY</h1>
+    <p>
+      PALDOHANAY | ALL GREEN
+    </p>
+    <a href="https://rb.gy/e9x61q"
+    <button >LINK HERE</button>
+</a>
+  </div>
+
+</body>
+</html>
